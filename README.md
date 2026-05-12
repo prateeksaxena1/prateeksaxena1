@@ -1,5 +1,5 @@
 # 💫 About Me:
-🚀Building web products, while maintaining daily GitHub commits and growing my online tech presence.<br><br>👥Open-source projects, frontend apps, startup ideas, and anything that involves building useful tech with passionate people.<br><br>🤝 Scaling products, system design, backend architecture, and turning ideas into real, shipped products.<br><br>🌱Advanced JavaScript frameworks, full-stack development, better UI/UX, and how to build scalable tech startups.<br><br>⚡ I’ve been obsessed with tech since 2006 and now document my entire journey through daily GitHub commits and Twitter.
+🚀Building web products, while maintaining daily GitHub commits and growing my online tech presence.<br><br>👥Open-source projects, frontend apps, startup ideas, and anything that involves building useful tech with passionate people.<br><br>🤝 Scaling products, system design, backend architecture, and turning ideas into real, shipped products.<br><br>🌱Advanced JavaScript frameworks, full-stack development, better UI/UX, and how to build scalable tech startups.<br><br>⚡ I’ve been obsessed with tech since i was born and now document my entire journey through daily GitHub commits and Twitter.
 
 
 ## 🌐 Socials:
